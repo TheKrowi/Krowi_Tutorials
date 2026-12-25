@@ -60,7 +60,7 @@ Test through Krowi_AchievementFilter, not with `Deploy.ps1` from this repo: that
 
 1. Commit the change on this repo's branch.
 2. In a Krowi_AchievementFilter worktree (`New-Worktree.ps1`), point the submodule at it: `git -C Libs\Krowi_Tutorials fetch "E:\World of Warcraft Addon Development\Krowi_Libraries\Krowi_Tutorials" <branch>`, then `git -C Libs\Krowi_Tutorials checkout FETCH_HEAD`.
-3. Deploy that worktree (Retail, then `-Client Classic`), ask Krowi to `/reload`, and run `Read-GameErrors.ps1` from it. Exercise: open the tutorial from the filter button's Help menu, page with the buttons and the mouse wheel, close it with Escape, and check after a `/reload` that viewed pages stay marked.
+3. Deploy that worktree (Retail, then `-Client Classic`), `/reload` with the kit's `Send-GameInput.ps1`, and run `Read-GameErrors.ps1` from it. Exercise: open the tutorial from the filter button's Help menu, page with the buttons and the mouse wheel, close it with Escape, and check after a `/reload` that viewed pages stay marked.
 4. Put the submodule pointer back before anything is committed there; the bump goes into Krowi_AchievementFilter's own PR after the release.
 
 Krowi_AchievementFilter loads on Retail, Mists and Titan only; no Krowi addon loads this library on Era or Anniversary, which the TOC claims.
